@@ -17,7 +17,10 @@ Sun Tzu's old advice, read for people who build and run agents.
 
 | Project | What it is |
 |---|---|
-| [five-gates](https://github.com/ai-suntzu/five-gates) | Five-gate working loop for Claude Code: scope, evidence, attack, verify, report |
+| [fable-mode-for-opus](https://github.com/ai-suntzu/fable-mode-for-opus) | Make Opus, Sonnet or Haiku verify before answering: scope, evidence, attack, verify, report |
+| [claude-code-model-routing](https://github.com/ai-suntzu/claude-code-model-routing) | Route each subtask to the cheapest model that clears it, to cut token cost |
+| [debug-ai](https://github.com/ai-suntzu/debug-ai) | Find out why a Claude output missed your intent, then fix it and verify |
+| [conserve](https://github.com/ai-suntzu/conserve) | One-command token-saving mode for Claude Code on Sonnet |
 | [expert-mode](https://github.com/ai-suntzu/expert-mode) | Claude answers four expert questions before the work |
 | [stuck-protocol](https://github.com/ai-suntzu/stuck-protocol) | Freeze a stuck agent, diagnose, re-plan once or park |
 | [preship-audit](https://github.com/ai-suntzu/preship-audit) | Twenty pre-ship security checks for vibe-coded web apps, with detect steps, fixes and OWASP ASVS 5.0.0 refs |
