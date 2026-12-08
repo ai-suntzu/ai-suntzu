@@ -5,11 +5,32 @@ Sun Tzu's old advice, read for people who build and run agents.
 
 ## What is here
 
-| Project | What it is | Status |
-|---|---|---|
-| [open-firecrawl](https://github.com/ai-suntzu/open-firecrawl) | The open-source Firecrawl alternative: a small self-hosted MCP server for web search, scrape and map | Now |
-| Agentic Crew | A council of agents for Claude Code that plans, builds and reviews | Coming |
-| More | More tools and notes for agent builders | Coming |
+### Tools and servers
+
+| Project | What it is |
+|---|---|
+| [open-firecrawl](https://github.com/ai-suntzu/open-firecrawl) | Self-hosted Firecrawl alternative MCP server for web search, scrape and map |
+| [agentic-crew](https://github.com/ai-suntzu/agentic-crew) | The LLM Council, now with hands, tools and work zones, to turn any idea into reality |
+| [dictation-cleaner](https://github.com/ai-suntzu/dictation-cleaner) | Hotkey tool that cleans dictated text in place with Claude (Windows, PowerShell) |
+
+### Claude Code skills
+
+| Project | What it is |
+|---|---|
+| [five-gates](https://github.com/ai-suntzu/five-gates) | Five-gate working loop for Claude Code: scope, evidence, attack, verify, report |
+| [expert-mode](https://github.com/ai-suntzu/expert-mode) | Claude answers four expert questions before the work |
+| [stuck-protocol](https://github.com/ai-suntzu/stuck-protocol) | Freeze a stuck agent, diagnose, re-plan once or park |
+| [preship-audit](https://github.com/ai-suntzu/preship-audit) | Twenty pre-ship security checks for vibe-coded web apps, with detect steps, fixes and OWASP ASVS 5.0.0 refs |
+| [adopt-tool](https://github.com/ai-suntzu/adopt-tool) | Vet, install, wire: a tool is not adopted until it has a trigger |
+| [handoff-file](https://github.com/ai-suntzu/handoff-file) | Briefing file that tells the reader to delete it |
+| [session-namer](https://github.com/ai-suntzu/session-namer) | Name unnamed Claude Code sessions from their transcripts so /resume is readable |
+| [windows-gotchas](https://github.com/ai-suntzu/windows-gotchas) | Windows fixes for Claude Code hooks and MCP (symptom, cause, fix) |
+
+### Writing
+
+| Project | What it is |
+|---|---|
+| [zh-tw-human-writing](https://github.com/ai-suntzu/zh-tw-human-writing) | 繁體中文（台灣）寫作 skill：讓 AI 寫的文字讀起來像人寫的 |
 
 > "If you know the enemy and know yourself, you need not fear the result of a hundred battles."
 > Sun Tzu, *The Art of War*, Chapter III, "Attack by Stratagem" (trans. Lionel Giles, 1910)
