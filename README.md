@@ -1,4 +1,4 @@
-# AI Suntzu
+# AI Suntzu (Eann Tang)
 
 The Art of War for the age of AI agents.
 Sun Tzu's old advice, read for people who build and run agents.
