@@ -19,6 +19,8 @@ Sun Tzu's old advice, read for people who build and run agents.
 |---|---|
 | [fable-mode-for-opus](https://github.com/ai-suntzu/fable-mode-for-opus) | Make Opus, Sonnet or Haiku verify before answering: scope, evidence, attack, verify, report |
 | [claude-code-model-routing](https://github.com/ai-suntzu/claude-code-model-routing) | Route each subtask to the cheapest model that clears it, to cut token cost |
+| [fable-routing](https://github.com/ai-suntzu/fable-routing) | Send each job to the cheapest Claude model that can do it, and never let the maker grade its own work |
+| [task-decomposer](https://github.com/ai-suntzu/task-decomposer) | Subagent that splits a job into waves of tasks with separate file zones, each tagged with a model and effort |
 | [debug-ai](https://github.com/ai-suntzu/debug-ai) | Find out why an AI output missed your intent, then fix it and verify. Works with any AI, not only Claude |
 | [conserve](https://github.com/ai-suntzu/conserve) | One-command token-saving mode for Claude Code on Sonnet |
 | [expert-mode](https://github.com/ai-suntzu/expert-mode) | Claude answers four expert questions before the work |
